@@ -24,7 +24,7 @@ env/
 */.ipynb_checkpoints/*
 
 # Data folders (keep structure if needed, ignore heavy raw/processed datasets)
-data/raw/*
+
 data/processed/*
 !data/raw/.gitkeep
 !data/processed/.gitkeep
