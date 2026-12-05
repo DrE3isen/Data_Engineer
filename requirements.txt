@@ -1,0 +1,18 @@
+# Data Manipulation & API Requests
+pandas>=2.2.0
+numpy>=1.26.0
+requests>=2.31.0
+
+# PostgreSQL & Environment Variables
+SQLAlchemy>=2.0.0
+psycopg2-binary>=2.9.9
+python-dotenv>=1.0.1
+
+# Machine Learning & Visualization
+scikit-learn>=1.4.0
+matplotlib>=3.8.0
+seaborn>=0.13.0
+
+# Jupyter Notebook
+jupyter>=1.0.0
+ipykernel>=6.29.0

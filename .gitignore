@@ -1,0 +1,44 @@
+# Environment variables & secrets (NEVER commit credentials)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+
+# Python & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.Python
+build/
+dist/
+.venv/
+venv/
+env/
+.conda/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# Data folders (keep structure if needed, ignore heavy raw/processed datasets)
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+*.csv
+*.parquet
+*.zip
+*.tar.gz
+
+# PostgreSQL / local database dumps
+*.sql.gz
+*.dump
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/settings.json
