@@ -24,7 +24,8 @@ env/
 */.ipynb_checkpoints/*
 
 # Data folders (keep structure if needed, ignore heavy raw/processed datasets)
-
+# Data folders
+data/raw/*
 data/processed/*
 !data/raw/.gitkeep
 !data/processed/.gitkeep
@@ -32,6 +33,12 @@ data/processed/*
 *.parquet
 *.zip
 *.tar.gz
+
+# Allow the 4 project datasets in data/raw/
+!data/raw/mobility_locations_jan_2025.csv
+!data/raw/mobility_stations_jan_2025_sample.csv
+!data/raw/mobility_trips_jan_2025_sample.csv
+!data/raw/weather_data_jan_2025.csv
 
 # PostgreSQL / local database dumps
 *.sql.gz
