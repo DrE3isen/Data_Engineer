@@ -1,4 +1,3 @@
-from src.load import get_db_engine
 """
 CityPulse - SQL Analytics Module
 
@@ -9,6 +8,7 @@ Task 2.1:
 """
 
 import pandas as pd
+from src.load import get_db_engine
 from sqlalchemy import text
 
 
@@ -148,13 +148,10 @@ def execute_query(engine, query):
     Return the query result as a Pandas DataFrame.
     """
 
+    # Works with SQLAlchemy 1.4 (used by Airflow) and 2.x
     with engine.connect() as connection:
-        result = pd.read_sql_query(
-            text(query),
-            connection
-        )
-
-    return result
+        rows = connection.execute(text(query))
+        return pd.DataFrame(rows.fetchall(), columns=list(rows.keys()))
 
 
 # ============================================================

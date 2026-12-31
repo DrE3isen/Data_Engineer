@@ -93,6 +93,7 @@ def _insert_ignore_conflicts(
     records: list[dict[str, Any]],
     conflict_elements: list[str] | str,
     chunk_size: int = 1000,
+    update: bool = False,
 ) -> int:
     """Insert records into PostgreSQL using SQLAlchemy Core with ON CONFLICT DO NOTHING."""
     if not records:
@@ -107,7 +108,14 @@ def _insert_ignore_conflicts(
     with engine.begin() as conn:
         for start in range(0, len(records), chunk_size):
             batch = records[start : start + chunk_size]
-            stmt = pg_insert(table).values(batch).on_conflict_do_nothing(index_elements=conflict_elements)
+            stmt = pg_insert(table).values(batch)
+            if update:  # upsert: refresh corrected values on rerun
+                stmt = stmt.on_conflict_do_update(
+                    index_elements=conflict_elements,
+                    set_={k: stmt.excluded[k] for k in batch[0] if k not in conflict_elements},
+                )
+            else:
+                stmt = stmt.on_conflict_do_nothing(index_elements=conflict_elements)
             result = conn.execute(stmt)
             if result.rowcount and result.rowcount > 0:
                 inserted_total += result.rowcount
@@ -200,6 +208,7 @@ def load_weather(engine: Engine, weather_df: pd.DataFrame) -> int:
         table_name="fact_weather_daily",
         records=records,
         conflict_elements=["location_id", "date"],
+        update=True,
     )
 
 

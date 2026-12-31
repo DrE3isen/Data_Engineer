@@ -73,7 +73,7 @@ def fetch_weather_from_api(
 ) -> pd.DataFrame:
     """
     Fetch hourly historical weather from Open-Meteo and aggregate it daily.
-    Daily values: mean temperature, total precipitation, mean humidity,
+    Daily values: mean temperature, total rain (snowfall excluded), mean humidity,
     and maximum hourly wind speed.
     """
     if locations is None:
@@ -83,7 +83,7 @@ def fetch_weather_from_api(
     hourly_fields = [
         "time",
         "temperature_2m",
-        "precipitation",
+        "rain",
         "relative_humidity_2m",
         "wind_speed_10m",
     ]
@@ -125,7 +125,7 @@ def fetch_weather_from_api(
             {
                 "Date": pd.to_datetime(hourly["time"], errors="coerce"),
                 "Temperature_Celsius": hourly["temperature_2m"],
-                "Rainfall_mm": hourly["precipitation"],
+                "Rainfall_mm": hourly["rain"],
                 "Relative_Humidity_Percent": hourly["relative_humidity_2m"],
                 "Wind_Speed_kmh": hourly["wind_speed_10m"],
             }
@@ -366,5 +366,3 @@ if __name__ == "__main__":
             print("Columns:", df.columns.tolist())
             print("Missing values:\n", df.isna().sum()[df.isna().sum() > 0])
             print(df.head(3))
-
-
