@@ -1,0 +1,1 @@
+"use strict";(self.rspackChunk_JUPYTERLAB_CORE_OUTPUT=self.rspackChunk_JUPYTERLAB_CORE_OUTPUT||[]).push([[7965],{66876(e,s,c){c.d(s,{createPacketServices:()=>r.$});var r=c(57866);c(53259)}}]);
