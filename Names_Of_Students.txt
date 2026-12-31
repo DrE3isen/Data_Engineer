@@ -1,5 +1,0 @@
-Name      |          student_id
-Motaz Salih Ayoub    2338188
-AbdelRahman Takrouri 2332712
-AbdelRahman Qais     2330296
-Ahmad Moyad Hishky   2330648

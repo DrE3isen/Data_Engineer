@@ -1,0 +1,22 @@
+# Versions used to produce the submitted results (Python 3.12)
+
+# Data manipulation and API requests
+pandas==3.1.2
+numpy==2.6.0
+requests==2.34.2
+
+# PostgreSQL and environment variables
+SQLAlchemy==2.1.10
+psycopg2-binary==2.9.13
+python-dotenv==1.2.5
+
+# Machine learning and visualization
+scikit-learn==1.10.0
+joblib==1.6.0
+matplotlib==3.11.2
+
+# Notebook
+jupyter==1.1.1
+ipykernel==7.4.0
+
+# Apache Airflow runs in its own environment: see README.md, section 6.

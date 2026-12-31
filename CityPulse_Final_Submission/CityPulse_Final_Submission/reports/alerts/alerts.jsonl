@@ -1,0 +1,11 @@
+{"time": "2026-12-31T11:48:31.576056+00:00", "type": "high_demand", "message": "8 hours above 43 trips; peak 61 at 2025-01-29 17:00:00"}
+{"time": "2026-12-31T12:01:10.141455+00:00", "type": "data_quality", "message": "weather: 1 values of Relative_Humidity_Percent missing or outside [0, 100]"}
+{"time": "2026-12-31T12:01:56.326728+00:00", "type": "high_demand", "message": "8 hours above 43 trips; peak 61 at 2025-01-29 17:00:00"}
+{"time": "2026-12-31T13:51:07.344443+00:00", "type": "high_demand", "message": "8 hours above 43 trips; peak 61 at 2025-01-29 17:00:00"}
+{"time": "2026-12-31T13:51:42.756710+00:00", "type": "high_demand", "message": "8 hours above 43 trips; peak 61 at 2025-01-29 17:00:00"}
+{"time": "2026-12-31T14:08:20.455868+00:00", "type": "data_quality", "message": "weather: 1 values of Relative_Humidity_Percent missing or outside [0, 100]"}
+{"time": "2026-12-31T14:08:20.504804+00:00", "type": "task_failure", "message": "task transform_and_validate_data failed: weather: 1 values of Relative_Humidity_Percent missing or outside [0, 100]"}
+{"time": "2026-12-31T14:28:25.896811+00:00", "type": "data_quality", "message": "weather: 1 values of Relative_Humidity_Percent missing or outside [0, 100]"}
+{"time": "2026-12-31T14:28:37.992503+00:00", "type": "high_demand", "message": "8 hours above 43 trips; peak 61 at 2025-01-29 17:00:00"}
+{"time": "2026-12-31T15:29:19.970512+00:00", "type": "data_quality", "message": "weather: 1 values of Relative_Humidity_Percent missing or outside [0, 100]"}
+{"time": "2026-12-31T15:29:26.527518+00:00", "type": "high_demand", "message": "8 hours above 43 trips; peak 61 at 2025-01-29 17:00:00"}
